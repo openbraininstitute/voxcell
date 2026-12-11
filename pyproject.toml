@@ -34,7 +34,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-docs = ["sphinx-bluebrain-theme"]
+docs = ["sphinx>=8.2,<10", "obi-sphinx-theme>=2.0.0"]
 
 [project.urls]
 Homepage = "https://github.com/openbraininstitute/voxcell"
